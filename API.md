@@ -1,5 +1,6 @@
 # The Backend API
-The API Endpoints are reachable under the root `apiurl.com/api`
+The API Endpoints are reachable under the root  
+`apiurl.com/api`
 
 ## Checkpoint
 Returns the checkpoint object  
