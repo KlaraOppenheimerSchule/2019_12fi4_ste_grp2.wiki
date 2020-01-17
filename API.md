@@ -1,6 +1,34 @@
 # The Backend API
 The API Endpoints are reachable under the root  
 `https://example.com/api`
+- [Checkpoint](#checkpoint)
+	- [List all Checkpoints](#list-all-checkpoints)
+	- [Create Checkpoint](#create-checkpoint)
+	- [Update Checkpoint](#update-checkpoint)
+	- [Delete Checkpoint](#delete-checkpoint)
+	- [Visit Checkpoint](#visit-checkpoint)
+	- [List all Visitors](#list-all-visitors)
+- [User](#user)
+	- [Create User](#create-user)
+	- [Update User](#update-user)
+	- [Delete User](#delete-user)
+- [Session](#session)
+	- [Create Session](#create-session)
+	- [Validate Session](#validate-session)
+	- [Destroy Session](#destroy-session)
+- [Class](#class)
+	- [List all Classes](#list-all-classes)
+	- [Create Class](#create-class)
+- [Student](#student)
+	- [Create Student](#create-student)
+	- [Set Student Present Flag](#set-student-present-flag)
+	- [Get Student visited Checkpoints](#get-student-visited-checkpoints)
+	- [Get Student Class](#get-student-class)
+- [Statistics](#statistics)
+	- [Top Students](#top-students)
+	- [Top Classes](#top-classes)
+	- [Student](#student-1)
+	- [Class](#class-1)
 
 ## Checkpoint
 Returns the checkpoint object  
