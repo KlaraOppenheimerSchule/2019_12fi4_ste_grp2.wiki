@@ -12,6 +12,7 @@ The API Endpoints are reachable under the root
 	- [Create User](#create-user)
 	- [Update User](#update-user)
 	- [Delete User](#delete-user)
+	- [List associated Checkpoints](#list-associated-checkpoints)
 - [Session](#session)
 	- [Create Session](#create-session)
 	- [Validate Session](#validate-session)
