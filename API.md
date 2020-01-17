@@ -64,6 +64,9 @@ Updates and returns a user object
 ### Delete User
 Deletes a checkpoint object  
 `/user/:id/delete/:token`
+### List associated Checkpoints
+Lists all associated checkpoints of a user object
+`/user/:id/checkpoints/:token`
 
 ## Session
 ### Create Session
