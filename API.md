@@ -65,7 +65,7 @@ Returns the student object
 Creates and returns a student object  
 `/student/create/:token/:classId/:studentCount`
 ### Set Student Present Flag
-Sets the present flag (flag=true/false)
+Sets the present flag (flag=true/false)  
 `/student/:id/present/:token/:flag`
 ### Get Student visited Checkpoints
 Returns a list of all visited checkpoints of this student  
