@@ -12,7 +12,7 @@ The API Endpoints are reachable under the root
 	- [Create User](#create-user)
 	- [Update User](#update-user)
 	- [Delete User](#delete-user)
-	- [List associated Checkpoints](#list-associated-checkpoints)
+	- [Associated Checkpoints](#associated-checkpoints)
 - [Session](#session)
 	- [Create Session](#create-session)
 	- [Validate Session](#validate-session)
@@ -65,8 +65,8 @@ Updates and returns a user object
 ### Delete User
 Deletes a checkpoint object  
 `/user/:id/delete/:token`
-### List associated Checkpoints
-Lists all associated checkpoints of a user object
+### Associated Checkpoints
+Lists all associated checkpoints of a user object  
 `/user/:id/checkpoints/:token`
 
 ## Session
