@@ -88,7 +88,7 @@ Returns all available class objects
 `/class/all/:token`
 ### Create Class
 Creates and returns a class object  
-`/class/:token/:className`
+`/class/create/:token/:className`
 
 ## Student
 Returns the student object  
